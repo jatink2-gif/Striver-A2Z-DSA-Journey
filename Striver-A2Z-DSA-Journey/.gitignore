@@ -1,0 +1,10 @@
+*.exe
+*.out
+*.o
+*.obj
+*.dll
+*.log
+.vscode/
+.env
+.env.*
+tempCodeRunnerFile.cpp
